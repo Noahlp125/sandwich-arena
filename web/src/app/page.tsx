@@ -1,5 +1,5 @@
-import { Arena } from "@/components/Arena";
+import { Home } from "@/components/Home";
 
-export default function Home() {
-  return <Arena />;
+export default function Page() {
+  return <Home />;
 }

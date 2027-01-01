@@ -28,7 +28,7 @@ function getPlays(mode: Mode, amount: number, sim: Simulation): Play[] {
   ];
 }
 
-function PriceChart({ prices, step, safe }: { prices: number[]; step: number; safe: boolean }) {
+export function PriceChart({ prices, step, safe }: { prices: number[]; step: number; safe: boolean }) {
   const id = "c" + useId().replace(/[^a-zA-Z0-9]/g, "");
   const color = safe ? "#A48CFF" : "#FFB224";
 
